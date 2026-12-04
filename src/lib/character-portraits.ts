@@ -88,7 +88,12 @@ export function useCharacterPortraitUrls(paths: ReadonlyArray<string>): Record<s
       }
       const urls: Record<string, string> = {};
       for (const entry of data) {
-        if (entry.path !== null && entry.signedUrl !== "") {
+        if (
+          typeof entry.path === "string" &&
+          entry.path !== "" &&
+          typeof entry.signedUrl === "string" &&
+          entry.signedUrl !== ""
+        ) {
           urls[entry.path] = entry.signedUrl;
         }
       }
