@@ -14,6 +14,13 @@ const badgeVariants = cva(
         destructive:
           "border-transparent bg-destructive text-destructive-foreground shadow hover:bg-destructive/80",
         outline: "text-foreground",
+        gold: "border-gold-coin/40 bg-gold-coin/15 text-gold-coin",
+        silver: "border-silver-coin/40 bg-silver-coin/15 text-silver-coin",
+        copper: "border-copper-coin/40 bg-copper-coin/15 text-copper-coin",
+        questActive: "border-primary/45 bg-primary/15 text-primary",
+        questDone: "border-emerald-quest/45 bg-emerald-quest/15 text-emerald-quest",
+        arcane: "border-arcane/45 bg-arcane/15 text-arcane",
+        crimson: "border-crimson-wax/50 bg-crimson-wax/20 text-foreground",
       },
     },
     defaultVariants: {

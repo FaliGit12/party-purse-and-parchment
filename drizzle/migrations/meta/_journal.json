@@ -1,5 +1,27 @@
 {
   "version": "7",
   "dialect": "postgresql",
-  "entries": []
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796341870709,
+      "tag": "0000_create_dnd_campaign_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796341918149,
+      "tag": "0001_optional_shared_target_rpc_defaults",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796341961084,
+      "tag": "0002_clean_campaign_rpc_names",
+      "breakpoints": true
+    }
+  ]
 }
