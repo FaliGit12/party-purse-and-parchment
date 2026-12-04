@@ -11,4 +11,4 @@
 - [x] Construir Diario de Campaña (sesiones, misiones activas/completadas, PNJ y lugares)
 - [x] Construir panel del Dungeon Master (invitaciones, miembros y edición de la campaña)
 - [x] Verificar lint, pruebas unitarias y recorrido completo en navegador
-- [ ] Asignar el rol inicial de Dungeon Master (pendiente de recibir el correo del DM en la pregunta abierta)
+- [x] Asignar el rol inicial provisional de Dungeon Master a rdelosantosmarcos@gmail.com
