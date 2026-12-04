@@ -52,3 +52,10 @@ belong to this project, so change one only when the user asks for a different
 standard. Only Oxlint loads `tools/oxlint/`, `@cloudflare/oxlint-config`,
 `@oxlint/plugins` and `oxlint-tsgolint`, so keep them even when a tool reports
 them unused.
+
+## Architecture
+
+- All signed-in campaign views live under `src/routes/_authenticated/` behind a single `ssr: false` layout (`route.tsx`) that enforces Supabase Auth and private campaign membership via `accept_campaign_invitation` RPC; public routes are `/`, `/auth`, and `/reset-password`.
+- Authorization relies on `public.user_roles` (`admin` = Dungeon Master, `user` = Jugador) and `public.campaign_members` checked through `SECURITY DEFINER` helpers (`has_role`, `user_campaign_ids`) with no `profiles` table; never add first-user bootstrap or self-claim role assignment.
+- Monetary mutations and inventory transfers go through atomic Postgres RPCs (`record_campaign_transaction`, `transfer_campaign_item`) so coin pouches, shared treasury, item stacks, and `campaign_activity` stay consistent under RLS.
+- Live multi-user synchronization uses a single debounced Realtime channel per active campaign (`useCampaignRealtime` in `src/lib/campaign-queries.ts`) invalidating TanStack Query caches.

@@ -154,7 +154,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       <Outlet />
-      <Toaster richColors position="bottom-right" />
+      <Toaster theme="dark" richColors position="bottom-right" />
     </QueryClientProvider>
   );
 }
