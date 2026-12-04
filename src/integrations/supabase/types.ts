@@ -310,6 +310,7 @@ export type Database = {
         Row: {
           campaign_id: string
           character_class: string
+          character_sheet: NonNullable<Json>
           copper: number
           created_at: string
           description: string
@@ -318,6 +319,7 @@ export type Database = {
           level: number
           name: string
           player_name: string
+          portrait_path: string | null
           race: string
           silver: number
           updated_at: string
@@ -327,6 +329,7 @@ export type Database = {
         Insert: {
           campaign_id: string
           character_class: string
+          character_sheet?: NonNullable<Json>
           copper?: number
           created_at?: string
           description?: string
@@ -335,6 +338,7 @@ export type Database = {
           level?: number
           name: string
           player_name: string
+          portrait_path?: string | null
           race: string
           silver?: number
           updated_at?: string
@@ -343,6 +347,7 @@ export type Database = {
         Update: {
           campaign_id?: string
           character_class?: string
+          character_sheet?: NonNullable<Json>
           copper?: number
           created_at?: string
           description?: string
@@ -351,6 +356,7 @@ export type Database = {
           level?: number
           name?: string
           player_name?: string
+          portrait_path?: string | null
           race?: string
           silver?: number
           updated_at?: string
